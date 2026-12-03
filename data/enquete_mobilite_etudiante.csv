@@ -1,0 +1,84 @@
+genre;tranche_age;reorientation;filiere;type_bac;niveau_post_bac;alternant;boursier;emploi_etudiant;situation_foyer;transport_principal;transport_secondaire;duree_trajet;problemes_trajet;permis_conduire;souhait_permis
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +2;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Non;Non
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Non;Oui;Non;Parental;Véhicule motorisé;Transport en commun;Moins de 30 min;Non;Oui;
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Non;Non;Non;Parental;Transport en commun;Véhicule motorisé;Entre 1h et 1h30;Oui;Oui;
+Femme;18 à 22 ans;Oui;BUT;Général;Bac +2;Oui;Non;Oui;Parental;Transport en commun;A pied;Entre 30 min et 1 heure;Non;Oui;
+Femme;23 ans ou plus;Oui;BUT;Général;Bac +2;Oui;Non;Non;Parental;Transport en commun;A pied;Entre 1h et 1h30;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +2;Non;Non;Non;Parental;Véhicule motorisé;Je n'en ai pas;Entre 1h et 1h30;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;;Parental;Transport en commun;Véhicule motorisé;Entre 1h et 1h30;Oui;Oui;
+Femme;23 ans ou plus;Oui;BUT;Général;Bac +8;Oui;Non;Oui;Seul;Transport en commun;Véhicule motorisé;Entre 30 min et 1 heure;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;23 ans ou plus;Oui;BUT;Général;Bac +2;Non;Non;Non;Parental;Transport en commun;Transport en commun;1h30 ou plus;Oui;Oui;Oui
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Je ne sais pas
+Homme;18 à 22 ans;Oui;BUT;Technologique;Bac +3;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Moins de 30 min;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;Oui;Parental;Transport en commun;A pied;Entre 1h et 1h30;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +2;Oui;Non;Non;Seul;Transport en commun;A pied;Entre 30 min et 1 heure;Non;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +2;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +2;Oui;Non;Oui;Parental;Transport en commun;A pied;Entre 30 min et 1 heure;Oui;Oui;
+Femme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Non;Oui;Non;Parental;Véhicule motorisé;Transport en commun;Entre 30 min et 1 heure;Oui;Oui;
+Homme;23 ans ou plus;Oui;LICENCE PRO;Général;Bac +5;Non;Non;Oui;Seul;Transport en commun;Je n'en ai pas;Moins de 30 min;Non;Non;Je ne sais pas
+Femme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;Non;Parental;Vélos/Trottinette;Transport en commun;Moins de 30 min;Non;Oui;
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +1;Non;Oui;Oui;Parental;A pied;Véhicule motorisé;Moins de 30 min;Non;Oui;
+Femme;18 à 22 ans;Non;LICENCE;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Transport en commun;Entre 30 min et 1 heure;Oui;Non;Oui
+Femme;18 à 22 ans;Oui;LICENCE;Général;Bac +4;Non;Oui;Non;Parental;Transport en commun;A pied;Entre 30 min et 1 heure;Oui;Oui;
+Femme;18 à 22 ans;Non;LICENCE;Général;Bac +3;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;1h30 ou plus;Oui;Oui;
+Femme;18 à 22 ans;Non;LICENCE;Général;Bac +3;Non;Non;Oui;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Oui;
+Homme;18 à 22 ans;Non;LICENCE;Général;Bac +3;Non;Non;Non;Parental;Transport en commun;A pied;Moins de 30 min;Non;Non;Oui
+Femme;18 à 22 ans;Non;LICENCE;Général;Bac +3;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;1h30 ou plus;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;LICENCE;Général;Bac +3;Non;Oui;Non;Parental;Transport en commun;A pied;1h30 ou plus;Oui;Non;Oui
+Femme;18 à 22 ans;Oui;LICENCE;Général;Bac +3;Non;Oui;Non;Parental;Transport en commun;Véhicule motorisé;Entre 30 min et 1 heure;Non;Oui;
+Femme;18 à 22 ans;Oui;LICENCE;Général;Bac +3;Non;Oui;Non;Parental;Transport en commun;A pied;Entre 1h et 1h30;Oui;Non;Oui
+Femme;23 ans ou plus;Non;LICENCE;Général;Bac +3;Non;Non;Oui;Parental;Transport en commun;Transport en commun;Entre 30 min et 1 heure;Oui;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Non;Oui;Parental;Transport en commun;Véhicule motorisé;Entre 1h et 1h30;Oui;Oui;
+Homme;18 à 22 ans;Non;Autre;Technologique;Bac +1;Non;Non;Oui;Parental;A pied;Je n'en ai pas;Moins de 30 min;Non;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Technologique;Bac +1;Non;Oui;Non;Parental;Transport en commun;Transport en commun;Entre 1h et 1h30;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Non;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +2;Non;Oui;Non;Parental;Véhicule motorisé;Transport en commun;Entre 30 min et 1 heure;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +2;Non;Oui;Non;Parental;Véhicule motorisé;Transport en commun;Moins de 30 min;Non;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Non;Oui;
+Homme;18 à 22 ans;Non;Autre;Technologique;Bac +1;Oui;Non;Oui;Parental;Transport en commun;A pied;Entre 30 min et 1 heure;Non;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Oui;Non;Parental;Transport en commun;Transport en commun;Entre 1h et 1h30;Non;Non;Je ne sais pas
+Femme;18 à 22 ans;Oui;BUT;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Non;Non;Parental;Transport en commun;A pied;Entre 1h et 1h30;Oui;Non;Non
+Homme;18 à 22 ans;Oui;LICENCE;Général;Bac +1;Non;Non;Non;Parental;Transport en commun;A pied;Entre 1h et 1h30;Oui;Non;Je ne sais pas
+Homme;18 à 22 ans;Oui;Autre;Général;Bac +1;Non;Non;Non;Parental;Transport en commun;A pied;Moins de 30 min;Non;Non;Je ne sais pas
+Homme;23 ans ou plus;Oui;Autre;Général;Bac +8;Non;Non;Oui;Parental;A pied;Véhicule motorisé;Moins de 30 min;Non;Oui;
+Femme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Oui;Oui;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Non;Je ne sais pas
+Femme;18 à 22 ans;Oui;BUT;Général;Bac +1;Non;Oui;Non;Parental;Véhicule motorisé;Transport en commun;Entre 30 min et 1 heure;Non;Oui;
+Femme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Non;Non;Collocation;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Non;Je ne sais pas
+Femme;18 à 22 ans;Oui;BUT;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Non;Non;Parental;Transport en commun;Véhicule motorisé;Entre 1h et 1h30;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Non;Non;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Non;Non;Oui
+Femme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Non;Non;Parental;Transport en commun;Véhicule motorisé;Entre 1h et 1h30;Oui;Non;Oui
+Femme;18 à 22 ans;Oui;BUT;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Oui;
+Femme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;A pied;Entre 30 min et 1 heure;Oui;Oui;
+Femme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Oui;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Non
+Homme;23 ans ou plus;Non;BUT;Général;Bac +1;Non;Oui;Non;Seul;Transport en commun;Je n'en ai pas;1h30 ou plus;Oui;Oui;
+Femme;18 à 22 ans;Non;Autre;Général;Bac +3;Oui;Oui;Oui;Parental;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Oui;
+Femme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Non;Non;Collocation;Transport en commun;Je n'en ai pas;Entre 1h et 1h30;Oui;Non;Je ne sais pas
+Femme;18 à 22 ans;Oui;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Non;Parental;Transport en commun;Véhicule motorisé;Entre 30 min et 1 heure;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Général;Bac +1;Non;Oui;Oui;Parental;Transport en commun;Véhicule motorisé;Entre 30 min et 1 heure;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +1;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Non;Non;Oui
+Homme;18 à 22 ans;Oui;BUT;Général;Bac +2;Non;Oui;Non;Parental;Transport en commun;Véhicule motorisé;Entre 30 min et 1 heure;Oui;Oui;
+Femme;18 à 22 ans;Non;LICENCE;Général;Bac +3;Non;Oui;Non;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Non;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Technologique;Bac +2;Oui;Non;Oui;Parental;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Oui;
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;Oui;Parental;A pied;Transport en commun;Moins de 30 min;Non;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;Oui;Seul;Transport en commun;Je n'en ai pas;1h30 ou plus;Oui;Non;Non
+Femme;23 ans ou plus;Oui;BUT;Technologique;Bac +2;Non;Non;Oui;Parental;Véhicule motorisé;Je n'en ai pas;Entre 30 min et 1 heure;;Non;Oui
+Homme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;Oui;Parental;Transport en commun;Véhicule motorisé;Entre 30 min et 1 heure;Oui;Oui;
+Femme;18 à 22 ans;Non;LICENCE;Technologique;Bac +3;Oui;Non;Oui;Seul;Véhicule motorisé;Transport en commun;Entre 30 min et 1 heure;Oui;Oui;Je ne sais pas
+Homme;23 ans ou plus;Oui;BUT;Général;Bac +5;Non;Oui;Non;Seul;Véhicule motorisé;Transport en commun;Entre 1h et 1h30;Oui;Oui;Non
+Homme;18 à 22 ans;Oui;LICENCE;Général;Bac +3;Oui;Non;Oui;Parental;Véhicule motorisé;Transport en commun;Moins de 30 min;Oui;Oui;Non
+Homme;18 à 22 ans;Non;BUT;Général;Bac +3;Non;Non;Non;Parental;Véhicule motorisé;Transport en commun;Entre 30 min et 1 heure;Oui;Oui;Non
+Femme;18 à 22 ans;Non;LICENCE;Général;Bac +3;Non;Oui;Non;Parental;Véhicule motorisé;Transport en commun;Entre 1h et 1h30;Oui;Oui;Non
+Femme;18 à 22 ans;Non;BUT;Général;Bac +2;Oui;Non;Oui;Seul;Transport en commun;Je n'en ai pas;Entre 30 min et 1 heure;Oui;Non;Je ne sais pas
+Homme;18 à 22 ans;Non;Autre;Technologique;Bac +1;Non;Non;Non;Parental;Transport en commun;A pied;Entre 30 min et 1 heure;Oui;Non;Je ne sais pas
