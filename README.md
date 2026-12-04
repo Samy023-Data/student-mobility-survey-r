@@ -1,5 +1,21 @@
 # Analyse statistique d'une enquête de mobilité étudiante (R)
 
+<!-- PORTFOLIO-HIGHLIGHTS:START -->
+![R](https://img.shields.io/badge/R-R%20Markdown-276DC3?logo=r&logoColor=white) ![Stats](https://img.shields.io/badge/Inf%C3%A9rence-IC%2095%25%20%7C%20Chi2%20%7C%20Cram%C3%A9r-0D9488)
+
+## Chiffres clés (`n = 83` étudiants, 16 variables)
+
+| Indicateur | Résultat mesuré |
+|---|---|
+| **Mode de transport dominant** | **Transport en commun** : **79,5 %** des répondants (`66 / 83`) |
+| **Association Foyer × Transport** | **V de Cramér = 0,103** · *p*-value $\chi^2$ = **0,942** *(indépendance statistique confirmée)* |
+
+## Aperçu visuel (Transports avec IC 95 % & Durées de trajet)
+
+![Analyse de la mobilité étudiante : proportions avec IC 95% et durées](images/mobilite_etudiante_overview.png)
+<!-- PORTFOLIO-HIGHLIGHTS:END -->
+
+
 Exploitation statistique en **R Markdown** d'une enquête anonyme (`n = 83` répondants, 16 variables socio-démographiques et de transport) : estimations de proportions avec intervalles de confiance à 95 % (correction de population finie), tests d'indépendance du $\chi^2$ / test exact de Fisher, intensité d'association (**V de Cramér**) et comparaison sondage simple vs stratification.
 
 ## Structure du dépôt
