@@ -13,6 +13,8 @@
 ## Aperçu visuel (Transports avec IC 95 % & Durées de trajet)
 
 ![Analyse de la mobilité étudiante : proportions avec IC 95% et durées](images/mobilite_etudiante_overview.png)
+
+> **Ce que ce graphique prouve :** Estimation statistique des parts modales avec marges d'incertitude (IC à 95 %) et distribution des temps de trajet sur l'échantillon étudiant (`n = 83`). **Conclusion :** Les **transports en commun** dominent largement (**79,5 %**), et le test d'indépendance (**V de Cramér = 0,103**, *p* = 0,942) montre que ce choix reste quasi identique quelle que soit la situation du foyer.
 <!-- PORTFOLIO-HIGHLIGHTS:END -->
 
 
